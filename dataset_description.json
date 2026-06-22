@@ -1,0 +1,19 @@
+{
+  "Authors": [
+    "Michael A. Tollefsrud",
+    "Matthew G. Wisniewski"
+  ],
+  "Name": "PitchMatch",
+  "License": "CC0",
+  "ReferencesAndLinks": [
+    ""
+  ],
+  "BIDSVersion": "1.8.0",
+  "HEDVersion": "8.1.0",
+  "GeneratedBy": [
+    {
+      "Name": "EEG-BIDS",
+      "Version": "10.5"
+    }
+  ]
+}
