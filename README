@@ -1,5 +1,5 @@
 This dataset is related to a Dissertation project on misophonia and working memory. Publication is in write-up at the time of this writing and will be linked appropriately. Concurrent behavioral data files (in the form of subject-level .mat files) are hosted in an OSF repository that will be linked.
-## <center>PROJECT OVERVIEW</center>
+## PROJECT OVERVIEW
 Misophonia is characterized by disproportionate emotional and physiological responses to specific "trigger" sounds, often accompanied by self-reported difficulty maintaining focus. This study sought to provide objective evidence of such cognitive disruptions by combining behavioral measures of auditory working memory (WM) with electroencephalographic (EEG) indices of neural processing. Fifty-five participants (23 misophonic, 32 control) completed a pitch-matching WM task under three distractor conditions: silence, neutral sounds, and individualized trigger sounds.
 
 
@@ -9,4 +9,6 @@ Subjects were presented with a pure tone (the target) to remember and try to rep
 
 
 ## DATA DESCRIPTION
-Data consists of single-session recordings on a 70-channel (64 EEG + 6 EXG) BioSemi ActiveTwo. The root directory contains BIDS-compliant data, the Original data imported into EEGLAB, high-pass filtered at 1 Hz and low-pass filtered at 50 Hz, and re-referenced to the Average, with no other modifications or data-cleaning steps. The derivatives folder holds the processed datasets in the original format used by the experimenter, including the subfolder structure and use of MATLAB-specific file formats, to allow direct replication of the published analysis using the provided analysis pipelines in the code folder. 
+The dataset consists of recordings collected using a 70-channel BioSemi ActiveTwo system, including 64 EEG channels and 6 external channels. The root directory contains BIDS-compliant EEG data. These data were imported into EEGLAB, high-pass filtered at 1 Hz, low-pass filtered at 50 Hz, and re-referenced to the average reference. No additional artifact rejection, independent component removal, or other data-cleaning steps were applied.
+
+The derivatives/ folder contains the processed datasets in the original format used by the experimenter. This includes the original subfolder structure and MATLAB-specific file formats, allowing direct replication of the published analyses using the analysis pipelines provided in the code/ folder.
