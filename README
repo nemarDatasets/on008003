@@ -15,4 +15,4 @@ At the end of the retention interval, participants reproduced the pitch of the t
 ## DATA DESCRIPTION
 The dataset consists of single-session recordings collected using a 70-channel BioSemi ActiveTwo system, including 64 EEG channels and 6 external channels. The root directory contains BIDS-compliant EEG data. These data were imported into EEGLAB, high-pass filtered at 1 Hz, low-pass filtered at 50 Hz, and re-referenced to the average reference. No additional artifact rejection, independent component removal, or other data-cleaning steps were applied.
 
-The derivatives/ folder contains the processed datasets in the original format used by the experimenter. This includes the original subfolder structure and MATLAB-specific file formats, allowing direct replication of the published analyses using the analysis pipelines provided in the code folder.
+The derivatives folder contains the processed datasets in the original format used by the experimenter. This includes the original subfolder structure and MATLAB-specific file formats, allowing direct replication of the published analyses using the analysis pipelines provided in the code folder.
