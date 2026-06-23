@@ -16,5 +16,8 @@
             "Version": "10.5"
         }
     ],
-    "Funding": []
+    "Funding": [
+        "National Science Foundation [#2341582]",
+        "National Institutes of Health [#P20GM113109]"
+    ]
 }
