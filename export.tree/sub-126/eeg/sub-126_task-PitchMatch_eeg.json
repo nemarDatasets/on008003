@@ -1,0 +1,22 @@
+{
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "FilterDescription": {
+      "Description": "high pass: 1, low pass: 50"
+    }
+  },
+  "ManufacturersModelName": "active 2",
+  "Manufacturer": "biosemie",
+  "EEGPlacementScheme": "64 chan custom",
+  "EEGReference": "average",
+  "CapManufacturer": "biosemie",
+  "InstitutionAddress": "biosemie",
+  "InstitutionalDepartmentName": " Psychological Sciences",
+  "InstitutionName": "Kansas State University",
+  "TaskName": "PitchMatch",
+  "EEGChannelCount": 0,
+  "MiscChannelCount": 70,
+  "RecordingType": "continuous",
+  "RecordingDuration": 3542,
+  "SamplingFrequency": 256
+}
