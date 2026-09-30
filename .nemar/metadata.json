@@ -2,12 +2,34 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Working Memory Disruption and Altered Alpha Dynamics In Misophonics",
+  "description": "EEG and behavioral dataset investigating auditory working memory in misophonia. Fifty-five participants (23 misophonic, 32 control) performed a pitch-matching working memory task with an 8-second retention interval under silent, neutral-sound, and individualized trigger-sound distractor conditions. The data support analysis of behavioral accuracy and precision alongside retention-period EEG activity, including alpha dynamics.",
+  "methods_description": "EEG was recorded with a 70-channel BioSemi ActiveTwo system (64 EEG channels and 6 external channels). Participants heard a pure-tone target, then a retention interval whose first 3.5 s contained a distractor (silence, neutral sound, or trigger sound), and finally reproduced the target pitch by moving a finger along a MIDI touchpad. Data were imported into EEGLAB, high-pass filtered at 1 Hz, low-pass filtered at 50 Hz, and re-referenced to the average reference.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "Michael A. Tollefsrud": {},
     "Matthew G. Wisniewski": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "misophonia"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "alpha oscillations"
+    },
+    {
+      "term": "auditory distraction"
+    },
+    {
+      "term": "pitch memory"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008003.v1.1.0",
@@ -35,12 +57,12 @@
       "award_number": "P20GM113109"
     }
   ],
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "66.75 GB (759 files)"
   ],
   "formats": [
     ".fig",
@@ -57,30 +79,6 @@
     ".tsv",
     ".txt",
     ".xlsx"
-  ],
-  "description": "This dataset contains EEG and behavioral data from a study examining working memory disruption and altered alpha dynamics in individuals with misophonia. Fifty-five participants (23 misophonic, 32 control) performed a pitch-matching working memory task under three distractor conditions (silence, neutral sounds, individualized trigger sounds) during a retention interval. The dataset combines behavioral pitch-reproduction accuracy with EEG measures to provide objective evidence of misophonia-related cognitive disruption.",
-  "methods_description": "EEG data were recorded using a 70-channel BioSemi ActiveTwo system (64 EEG channels, 6 external channels). Data were imported into EEGLAB, high-pass filtered at 1 Hz, low-pass filtered at 50 Hz, and re-referenced to the average reference. No artifact rejection or independent component removal was applied. Behavioral data were collected via a pitch-matching working memory task with a MIDI touchpad response device, under silent, neutral, and trigger-sound distractor conditions.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Misophonia"
-    },
-    {
-      "term": "Working Memory"
-    },
-    {
-      "term": "Alpha oscillations"
-    },
-    {
-      "term": "Auditory Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
-    },
-    {
-      "term": "Retention interval"
-    }
   ],
   "source_hash": "8f16b1a47252d9ed0e35bc2a3f44153051d78f43d435465b2e90b26bdf6c7dfe"
 }
