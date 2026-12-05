@@ -1,84 +1,36 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on008003",
+  "source": "openneuro",
+  "source_id": "ds008003",
   "title": "Working Memory Disruption and Altered Alpha Dynamics In Misophonics",
-  "description": "EEG and behavioral dataset investigating auditory working memory in misophonia. Fifty-five participants (23 misophonic, 32 control) performed a pitch-matching working memory task with an 8-second retention interval under silent, neutral-sound, and individualized trigger-sound distractor conditions. The data support analysis of behavioral accuracy and precision alongside retention-period EEG activity, including alpha dynamics.",
-  "methods_description": "EEG was recorded with a 70-channel BioSemi ActiveTwo system (64 EEG channels and 6 external channels). Participants heard a pure-tone target, then a retention interval whose first 3.5 s contained a distractor (silence, neutral sound, or trigger sound), and finally reproduced the target pitch by moving a finger along a MIDI touchpad. Data were imported into EEGLAB, high-pass filtered at 1 Hz, low-pass filtered at 50 Hz, and re-referenced to the average reference.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Michael A. Tollefsrud": {},
     "Matthew G. Wisniewski": {}
   },
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "misophonia"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "alpha oscillations"
-    },
-    {
-      "term": "auditory distraction"
-    },
-    {
-      "term": "pitch memory"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008003.v1.1.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008003",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008003",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
     }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.8.0",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
   ],
   "funding_references": [
     {
-      "funder_name": "National Science Foundation",
-      "award_number": "2341582"
+      "funder_name": "National Science Foundation [#2341582]"
     },
     {
-      "funder_name": "National Institutes of Health",
-      "award_number": "P20GM113109"
+      "funder_name": "National Institutes of Health [#P20GM113109]"
     }
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "66.75 GB (759 files)"
-  ],
-  "formats": [
-    ".fig",
-    ".icaspec",
-    ".icatimef",
-    ".icatopo",
-    ".jpg",
-    ".json",
-    ".m",
-    ".mat",
-    ".md",
-    ".set",
-    ".study",
-    ".tsv",
-    ".txt",
-    ".xlsx"
-  ],
-  "source_hash": "8f16b1a47252d9ed0e35bc2a3f44153051d78f43d435465b2e90b26bdf6c7dfe"
+  ]
 }
